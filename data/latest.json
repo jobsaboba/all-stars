@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T15:00:33+0000",
+  "updated": "2026-11-29T15:30:35+0000",
   "races": [
     {
       "time": "12:00",
@@ -330,11 +330,11 @@
           "odds": "7/2",
           "jockey": "Dylan Johnston",
           "trainer": "S Thomas",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.7,
-          "profit": null,
-          "bank": null
+          "profit": -0.7,
+          "bank": 816.85
         }
       ]
     },
@@ -354,11 +354,11 @@
           "odds": "13/2",
           "jockey": "Thomas O'Connor",
           "trainer": "Gerard O'Leary",
-          "pos": 0,
-          "res": null,
-          "stake": 0.7,
-          "profit": null,
-          "bank": null
+          "pos": 11,
+          "res": "LOSE",
+          "stake": 0.8,
+          "profit": -0.8,
+          "bank": 816.05
         }
       ]
     },
@@ -380,7 +380,7 @@
           "trainer": "Mrs C Williams",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -414,20 +414,20 @@
   "score": {
     "picks": 17,
     "races": 17,
-    "settled": 13,
+    "settled": 15,
     "won": 4,
     "placed": 5,
-    "lost": 4,
+    "lost": 6,
     "nr": 1,
-    "pending": 3
+    "pending": 1
   },
-  "staked": 11.7,
-  "returned": 19.58,
-  "profit": 7.88,
+  "staked": 12.0,
+  "returned": 18.38,
+  "profit": 6.38,
   "bank": {
     "start": 809.67,
-    "end": 817.55,
-    "next_stake": 0.7,
+    "end": 816.05,
+    "next_stake": 0.9,
     "ladder": [
       1,
       2,
@@ -435,10 +435,12 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 817.55
+    "season_end": 816.05
   }
 }
