@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T13:00:32+0000",
+  "updated": "2026-11-29T13:30:35+0000",
   "races": [
     {
       "time": "12:00",
@@ -114,11 +114,11 @@
           "odds": "5/1",
           "jockey": "Jordan Gainford",
           "trainer": "P Nolan",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": 817.39
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "9/4",
           "jockey": "Danny McMenamin",
           "trainer": "J Parkinson & S Smith",
-          "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.5,
+          "profit": 0.68,
+          "bank": 818.07
         }
       ]
     },
@@ -162,11 +162,11 @@
           "odds": "4/1",
           "jockey": "S Bowen",
           "trainer": "O Murphy",
-          "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "pos": 7,
+          "res": "LOSE",
+          "stake": 0.3,
+          "profit": -0.3,
+          "bank": 817.77
         }
       ]
     },
@@ -414,19 +414,19 @@
   "score": {
     "picks": 17,
     "races": 17,
-    "settled": 4,
-    "won": 2,
+    "settled": 7,
+    "won": 3,
     "placed": 2,
-    "lost": 0,
+    "lost": 2,
     "nr": 0,
-    "pending": 13
+    "pending": 10
   },
   "staked": 10.9,
-  "returned": 19.02,
-  "profit": 8.12,
+  "returned": 19.0,
+  "profit": 8.1,
   "bank": {
     "start": 809.67,
-    "end": 817.79,
+    "end": 817.77,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -436,6 +436,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 817.79
+    "season_end": 817.77
   }
 }
