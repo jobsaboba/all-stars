@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T19:00:54+0000",
+  "updated": "2026-11-30T20:00:55+0000",
   "races": [
     {
       "time": "12:00",
@@ -570,11 +570,11 @@
           "odds": "4/1",
           "jockey": "Jason Watson",
           "trainer": "M Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": 822.79
         }
       ]
     },
@@ -596,7 +596,7 @@
           "trainer": "D M Simcock",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -630,27 +630,28 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 16,
+    "settled": 17,
     "won": 6,
     "placed": 5,
-    "lost": 5,
+    "lost": 6,
     "nr": 8,
-    "pending": 2
+    "pending": 1
   },
-  "staked": 14.8,
-  "returned": 21.75,
-  "profit": 6.95,
+  "staked": 14.9,
+  "returned": 21.55,
+  "profit": 6.65,
   "bank": {
     "start": 816.14,
-    "end": 823.09,
-    "next_stake": 0.3,
+    "end": 822.79,
+    "next_stake": 0.4,
     "ladder": [
       1,
       2,
-      2
+      2,
+      3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 823.09
+    "season_end": 822.79
   }
 }
