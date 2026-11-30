@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T18:30:55+0000",
+  "updated": "2026-11-30T19:00:54+0000",
   "races": [
     {
       "time": "12:00",
@@ -546,11 +546,11 @@
           "odds": "11/2",
           "jockey": "K Stott",
           "trainer": "P J McBride",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.02,
+          "bank": 823.09
         }
       ]
     },
@@ -630,19 +630,19 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 15,
+    "settled": 16,
     "won": 6,
-    "placed": 4,
+    "placed": 5,
     "lost": 5,
     "nr": 8,
-    "pending": 3
+    "pending": 2
   },
   "staked": 14.8,
-  "returned": 21.73,
-  "profit": 6.93,
+  "returned": 21.75,
+  "profit": 6.95,
   "bank": {
     "start": 816.14,
-    "end": 823.07,
+    "end": 823.09,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -651,6 +651,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 823.07
+    "season_end": 823.09
   }
 }
