@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T16:01:04+0000",
+  "updated": "2026-12-01T16:30:55+0000",
   "races": [
     {
       "time": "11:50",
@@ -450,11 +450,11 @@
           "odds": "15/8",
           "jockey": "Ryan Kavanagh",
           "trainer": "Ian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 12,
+          "res": "LOSE",
           "stake": 0.7,
-          "profit": null,
-          "bank": null
+          "profit": -0.7,
+          "bank": 829.0
         }
       ]
     },
@@ -476,7 +476,7 @@
           "trainer": "M Botti",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "J Butler",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "K R Burke",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "T Ward",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "G Tutty",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "Miss E C Lavelle",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "J Parr",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "Ian Williams",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "R Hughes",
           "pos": 0,
           "res": null,
-          "stake": 0.7,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -678,29 +678,30 @@
   "score": {
     "picks": 28,
     "races": 28,
-    "settled": 16,
+    "settled": 17,
     "won": 6,
     "placed": 4,
-    "lost": 6,
+    "lost": 7,
     "nr": 2,
-    "pending": 10
+    "pending": 9
   },
-  "staked": 15.8,
-  "returned": 23.11,
-  "profit": 7.31,
+  "staked": 17.6,
+  "returned": 24.21,
+  "profit": 6.61,
   "bank": {
     "start": 822.39,
-    "end": 829.7,
-    "next_stake": 0.7,
+    "end": 829.0,
+    "next_stake": 0.9,
     "ladder": [
       2,
       2,
       3,
       4,
-      5
+      5,
+      7
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 829.7
+    "season_end": 829.0
   }
 }
