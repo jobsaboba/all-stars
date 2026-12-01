@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T14:01:08+0000",
+  "updated": "2026-12-01T14:30:53+0000",
   "races": [
     {
       "time": "11:50",
@@ -210,11 +210,11 @@
           "odds": "16/1",
           "jockey": "Charlie Hammond",
           "trainer": "S Edmunds",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.33,
+          "bank": 827.18
         }
       ]
     },
@@ -678,19 +678,19 @@
   "score": {
     "picks": 28,
     "races": 28,
-    "settled": 7,
+    "settled": 8,
     "won": 3,
-    "placed": 1,
+    "placed": 2,
     "lost": 3,
     "nr": 2,
-    "pending": 19
+    "pending": 18
   },
   "staked": 10.7,
-  "returned": 15.16,
-  "profit": 4.46,
+  "returned": 15.49,
+  "profit": 4.79,
   "bank": {
     "start": 822.39,
-    "end": 826.85,
+    "end": 827.18,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -699,6 +699,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 826.85
+    "season_end": 827.18
   }
 }
