@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T15:31:07+0000",
+  "updated": "2026-12-02T16:01:07+0000",
   "races": [
     {
       "time": "12:50",
@@ -282,11 +282,11 @@
           "odds": "9/4",
           "jockey": "Billy Loughnane",
           "trainer": "G Boughey",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": -0.14,
+          "bank": 832.35
         }
       ]
     },
@@ -306,11 +306,11 @@
           "odds": "5/2",
           "jockey": "Patrick McGettigan",
           "trainer": "J P Murtagh",
-          "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.6,
+          "profit": -0.6,
+          "bank": 831.75
         }
       ]
     },
@@ -330,11 +330,11 @@
           "odds": "11/2",
           "jockey": "Mark Winn",
           "trainer": "D O'Meara",
-          "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.7,
+          "profit": -0.7,
+          "bank": 831.05
         }
       ]
     },
@@ -356,7 +356,7 @@
           "trainer": "M D I Usher",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "Jack Jones",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "J Candlish",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "E Bethell",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "Daniel Murphy",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "Adam Kirby",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "K P De Foy",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "M D I Usher",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "Daniel Murphy",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "Mrs J Harrington",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "Dylan Cunha",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "J S Goldie",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -702,29 +702,32 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 10,
+    "settled": 13,
     "won": 4,
-    "placed": 2,
-    "lost": 4,
+    "placed": 3,
+    "lost": 6,
     "nr": 1,
-    "pending": 18
+    "pending": 15
   },
-  "staked": 18.4,
-  "returned": 20.13,
-  "profit": 1.73,
+  "staked": 23.2,
+  "returned": 23.49,
+  "profit": 0.29,
   "bank": {
     "start": 830.76,
-    "end": 832.49,
-    "next_stake": 0.5,
+    "end": 831.05,
+    "next_stake": 0.8,
     "ladder": [
       1,
       2,
       2,
       3,
-      4
+      4,
+      5,
+      6,
+      7
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 832.49
+    "season_end": 831.05
   }
 }
