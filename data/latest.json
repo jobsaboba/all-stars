@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T05:20:02+0000",
+  "updated": "2026-12-02T13:00:59+0000",
   "races": [
     {
       "time": "12:50",
@@ -18,11 +18,11 @@
           "odds": "5/4",
           "jockey": "Ian Power",
           "trainer": "J Candlish",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.7,
-          "profit": null,
-          "bank": null
+          "profit": 0.53,
+          "bank": 831.29
         }
       ]
     },
@@ -67,8 +67,8 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "pos": 0,
-          "res": null,
-          "stake": 0.7,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -702,31 +702,29 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 0,
-    "won": 0,
+    "settled": 1,
+    "won": 1,
     "placed": 0,
     "lost": 0,
-    "nr": 0,
-    "pending": 29
+    "nr": 1,
+    "pending": 27
   },
-  "staked": 20.3,
-  "returned": 20.3,
-  "profit": 0,
+  "staked": 19.6,
+  "returned": 20.13,
+  "profit": 0.53,
   "bank": {
     "start": 830.76,
-    "end": 830.76,
+    "end": 831.29,
     "next_stake": 0.7,
     "ladder": [
-      1,
       2,
       2,
       3,
       4,
-      5,
-      6
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 830.76
+    "season_end": 831.29
   }
 }
