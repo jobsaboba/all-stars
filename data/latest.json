@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T18:01:08+0000",
+  "updated": "2026-12-03T18:31:11+0000",
   "races": [
     {
       "time": "11:30",
@@ -402,11 +402,11 @@
           "odds": "7/4",
           "jockey": "Connor Planas",
           "trainer": "C Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": 839.4
         }
       ]
     },
@@ -426,11 +426,11 @@
           "odds": "11/10",
           "jockey": "R Havlin",
           "trainer": "J & T Gosden",
-          "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.5,
+          "profit": -0.5,
+          "bank": 838.9
         }
       ]
     },
@@ -452,7 +452,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "M & D Easterby",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "B Ellison",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "James Owen",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -558,28 +558,30 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 16,
+    "settled": 18,
     "won": 7,
     "placed": 6,
-    "lost": 3,
+    "lost": 5,
     "nr": 0,
-    "pending": 7
+    "pending": 5
   },
-  "staked": 13.0,
-  "returned": 20.92,
-  "profit": 7.92,
+  "staked": 14.1,
+  "returned": 21.12,
+  "profit": 7.02,
   "bank": {
     "start": 831.88,
-    "end": 839.8,
-    "next_stake": 0.4,
+    "end": 838.9,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 839.8
+    "season_end": 838.9
   }
 }
