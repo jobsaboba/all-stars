@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T20:31:04+0000",
+  "updated": "2026-12-03T21:01:05+0000",
   "races": [
     {
       "time": "11:30",
@@ -546,11 +546,11 @@
           "odds": "6/5",
           "jockey": "Cieren Fallon",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": -0.5,
+          "bank": 839.61
         }
       ]
     }
@@ -558,29 +558,30 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 22,
+    "settled": 23,
     "won": 8,
     "placed": 7,
-    "lost": 7,
+    "lost": 8,
     "nr": 0,
-    "pending": 1
+    "pending": 0
   },
   "staked": 13.6,
-  "returned": 21.83,
-  "profit": 8.23,
+  "returned": 21.33,
+  "profit": 7.73,
   "bank": {
     "start": 831.88,
-    "end": 840.11,
-    "next_stake": 0.5,
+    "end": 839.61,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
       2,
       3,
-      4
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 840.11
+    "season_end": 839.61
   }
 }
