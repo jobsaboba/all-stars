@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T18:30:50+0000",
+  "updated": "2026-12-04T19:00:50+0000",
   "races": [
     {
       "time": "12:00",
@@ -546,11 +546,11 @@
           "odds": "9/2",
           "jockey": "Gavin Ryan",
           "trainer": "P J F Murphy",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 4.8,
-          "profit": null,
-          "bank": null
+          "profit": -4.8,
+          "bank": 806.12
         }
       ]
     },
@@ -570,11 +570,11 @@
           "odds": "7/2",
           "jockey": "Joanna Mason",
           "trainer": "Mrs R Carr",
-          "pos": 0,
-          "res": null,
-          "stake": 4.8,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 5.1,
+          "profit": -5.1,
+          "bank": 801.02
         }
       ]
     },
@@ -620,7 +620,7 @@
           "trainer": "D K Weld",
           "pos": 0,
           "res": null,
-          "stake": 4.8,
+          "stake": 5.4,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "B Cawley",
           "pos": 0,
           "res": null,
-          "stake": 4.8,
+          "stake": 5.4,
           "profit": null,
           "bank": null
         }
@@ -654,20 +654,20 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 22,
+    "settled": 24,
     "won": 3,
     "placed": 2,
-    "lost": 17,
+    "lost": 19,
     "nr": 1,
-    "pending": 4
+    "pending": 2
   },
-  "staked": 66.4,
-  "returned": 37.71,
-  "profit": -28.69,
+  "staked": 67.9,
+  "returned": 29.31,
+  "profit": -38.59,
   "bank": {
     "start": 839.61,
-    "end": 810.92,
-    "next_stake": 4.8,
+    "end": 801.02,
+    "next_stake": 5.4,
     "ladder": [
       3,
       4,
@@ -687,10 +687,12 @@
       36,
       39,
       42,
-      45
+      45,
+      48,
+      51
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 810.92
+    "season_end": 801.02
   }
 }
