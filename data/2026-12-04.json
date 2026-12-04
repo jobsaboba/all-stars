@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T17:30:50+0000",
+  "updated": "2026-12-04T18:00:56+0000",
   "races": [
     {
       "time": "12:00",
@@ -450,11 +450,11 @@
           "odds": "8/11",
           "jockey": "J M Sheridan",
           "trainer": "J P O'Brien",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 3.6,
-          "profit": null,
-          "bank": null
+          "profit": -3.6,
+          "bank": 823.52
         }
       ]
     },
@@ -474,11 +474,11 @@
           "odds": "7/2",
           "jockey": "D Nolan",
           "trainer": "P Morris",
-          "pos": 0,
-          "res": null,
-          "stake": 3.6,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 3.9,
+          "profit": -3.9,
+          "bank": 819.62
         }
       ]
     },
@@ -500,7 +500,7 @@
           "trainer": "Stephen Thorne",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "Grant Tuer",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "P J F Murphy",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "D K Weld",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "B Cawley",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -654,20 +654,20 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 18,
+    "settled": 20,
     "won": 3,
     "placed": 2,
-    "lost": 13,
+    "lost": 15,
     "nr": 1,
-    "pending": 8
+    "pending": 6
   },
-  "staked": 59.8,
-  "returned": 47.31,
-  "profit": -12.49,
+  "staked": 63.7,
+  "returned": 43.71,
+  "profit": -19.99,
   "bank": {
     "start": 839.61,
-    "end": 827.12,
-    "next_stake": 3.6,
+    "end": 819.62,
+    "next_stake": 4.2,
     "ladder": [
       3,
       4,
@@ -683,10 +683,12 @@
       24,
       27,
       30,
-      33
+      33,
+      36,
+      39
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 827.12
+    "season_end": 819.62
   }
 }
