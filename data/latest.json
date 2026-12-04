@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T16:00:53+0000",
+  "updated": "2026-12-04T17:00:53+0000",
   "races": [
     {
       "time": "12:00",
@@ -378,11 +378,11 @@
           "odds": "3/1",
           "jockey": "Alex Jary",
           "trainer": "N Tinkler",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 2.7,
-          "profit": null,
-          "bank": null
+          "profit": -2.7,
+          "bank": 833.42
         }
       ]
     },
@@ -402,11 +402,11 @@
           "odds": "3/1",
           "jockey": "Robyn Donaghue-Leahy",
           "trainer": "P J Flynn",
-          "pos": 0,
-          "res": null,
-          "stake": 2.7,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 3.0,
+          "profit": -3.0,
+          "bank": 830.42
         }
       ]
     },
@@ -428,7 +428,7 @@
           "trainer": "H Palmer",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "J P O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "Stephen Thorne",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "Grant Tuer",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "P J F Murphy",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "D K Weld",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "B Cawley",
           "pos": 0,
           "res": null,
-          "stake": 2.7,
+          "stake": 3.3,
           "profit": null,
           "bank": null
         }
@@ -654,20 +654,20 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 15,
+    "settled": 17,
     "won": 3,
     "placed": 2,
-    "lost": 10,
+    "lost": 12,
     "nr": 1,
-    "pending": 11
+    "pending": 9
   },
-  "staked": 51.7,
+  "staked": 57.4,
   "returned": 48.21,
-  "profit": -3.49,
+  "profit": -9.19,
   "bank": {
     "start": 839.61,
-    "end": 836.12,
-    "next_stake": 2.7,
+    "end": 830.42,
+    "next_stake": 3.3,
     "ladder": [
       3,
       4,
@@ -680,10 +680,12 @@
       16,
       18,
       21,
-      24
+      24,
+      27,
+      30
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 836.12
+    "season_end": 830.42
   }
 }
