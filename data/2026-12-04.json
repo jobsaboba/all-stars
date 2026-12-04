@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T17:00:53+0000",
+  "updated": "2026-12-04T17:30:50+0000",
   "races": [
     {
       "time": "12:00",
@@ -426,11 +426,11 @@
           "odds": "10/1",
           "jockey": "C Lee",
           "trainer": "H Palmer",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 3.3,
-          "profit": null,
-          "bank": null
+          "profit": -3.3,
+          "bank": 827.12
         }
       ]
     },
@@ -452,7 +452,7 @@
           "trainer": "J P O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "Stephen Thorne",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "Grant Tuer",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "P J F Murphy",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "D K Weld",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "B Cawley",
           "pos": 0,
           "res": null,
-          "stake": 3.3,
+          "stake": 3.6,
           "profit": null,
           "bank": null
         }
@@ -654,20 +654,20 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 17,
+    "settled": 18,
     "won": 3,
     "placed": 2,
-    "lost": 12,
+    "lost": 13,
     "nr": 1,
-    "pending": 9
+    "pending": 8
   },
-  "staked": 57.4,
-  "returned": 48.21,
-  "profit": -9.19,
+  "staked": 59.8,
+  "returned": 47.31,
+  "profit": -12.49,
   "bank": {
     "start": 839.61,
-    "end": 830.42,
-    "next_stake": 3.3,
+    "end": 827.12,
+    "next_stake": 3.6,
     "ladder": [
       3,
       4,
@@ -682,10 +682,11 @@
       21,
       24,
       27,
-      30
+      30,
+      33
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 830.42
+    "season_end": 827.12
   }
 }
