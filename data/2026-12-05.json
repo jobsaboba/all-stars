@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T16:01:05+0000",
+  "updated": "2026-12-05T16:31:08+0000",
   "races": [
     {
       "time": "11:31",
@@ -642,11 +642,11 @@
           "odds": "7/2",
           "jockey": "Jason Hart",
           "trainer": "J Candlish",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 21.2,
-          "profit": null,
-          "bank": null
+          "profit": 44.52,
+          "bank": 788.09
         }
       ]
     },
@@ -668,7 +668,7 @@
           "trainer": "M Dods",
           "pos": 0,
           "res": null,
-          "stake": 21.2,
+          "stake": 20.0,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 21.2,
+          "stake": 20.0,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "Joey Ramsden",
           "pos": 0,
           "res": null,
-          "stake": 21.2,
+          "stake": 20.0,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "S England",
           "pos": 0,
           "res": null,
-          "stake": 21.2,
+          "stake": 20.0,
           "profit": null,
           "bank": null
         }
@@ -774,22 +774,21 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 24,
-    "won": 5,
+    "settled": 25,
+    "won": 6,
     "placed": 7,
     "lost": 12,
     "nr": 3,
-    "pending": 5
+    "pending": 4
   },
-  "staked": 356.1,
-  "returned": 301.86,
-  "profit": -54.24,
+  "staked": 351.3,
+  "returned": 341.58,
+  "profit": -9.72,
   "bank": {
     "start": 797.81,
-    "end": 743.57,
-    "next_stake": 21.2,
+    "end": 788.09,
+    "next_stake": 20.0,
     "ladder": [
-      14,
       16,
       18,
       21,
@@ -813,11 +812,10 @@
       142,
       156,
       170,
-      184,
-      198
+      184
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 743.57
+    "season_end": 788.09
   }
 }
