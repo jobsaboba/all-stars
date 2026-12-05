@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T15:31:05+0000",
+  "updated": "2026-12-05T16:01:05+0000",
   "races": [
     {
       "time": "11:31",
@@ -570,11 +570,11 @@
           "odds": "10/3",
           "jockey": "Freddie Gingell",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 17.0,
-          "profit": null,
-          "bank": null
+          "profit": -2.83,
+          "bank": 781.77
         }
       ]
     },
@@ -595,10 +595,10 @@
           "jockey": "Ned Fox",
           "trainer": "Miss V Williams",
           "pos": 0,
-          "res": null,
-          "stake": 17.0,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 18.4,
+          "profit": -18.4,
+          "bank": 763.37
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "9/4",
           "jockey": "Mr H C Swan",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
-          "stake": 17.0,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 19.8,
+          "profit": -19.8,
+          "bank": 743.57
         }
       ]
     },
@@ -644,7 +644,7 @@
           "trainer": "J Candlish",
           "pos": 0,
           "res": null,
-          "stake": 17.0,
+          "stake": 21.2,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "M Dods",
           "pos": 0,
           "res": null,
-          "stake": 17.0,
+          "stake": 21.2,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 17.0,
+          "stake": 21.2,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "Joey Ramsden",
           "pos": 0,
           "res": null,
-          "stake": 17.0,
+          "stake": 21.2,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "S England",
           "pos": 0,
           "res": null,
-          "stake": 17.0,
+          "stake": 21.2,
           "profit": null,
           "bank": null
         }
@@ -774,20 +774,20 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 21,
+    "settled": 24,
     "won": 5,
-    "placed": 6,
-    "lost": 10,
+    "placed": 7,
+    "lost": 12,
     "nr": 3,
-    "pending": 8
+    "pending": 5
   },
-  "staked": 330.9,
-  "returned": 317.69,
-  "profit": -13.21,
+  "staked": 356.1,
+  "returned": 301.86,
+  "profit": -54.24,
   "bank": {
     "start": 797.81,
-    "end": 784.6,
-    "next_stake": 17.0,
+    "end": 743.57,
+    "next_stake": 21.2,
     "ladder": [
       14,
       16,
@@ -811,10 +811,13 @@
       116,
       128,
       142,
-      156
+      156,
+      170,
+      184,
+      198
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 784.6
+    "season_end": 743.57
   }
 }
