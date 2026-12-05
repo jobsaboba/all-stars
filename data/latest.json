@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T18:31:06+0000",
+  "updated": "2026-12-05T19:01:08+0000",
   "races": [
     {
       "time": "11:31",
@@ -738,11 +738,11 @@
           "odds": "8/1",
           "jockey": "Miss Stephanie Dorey",
           "trainer": "Joey Ramsden",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 23.2,
-          "profit": null,
-          "bank": null
+          "profit": -23.2,
+          "bank": 723.29
         }
       ]
     },
@@ -764,7 +764,7 @@
           "trainer": "S England",
           "pos": 0,
           "res": null,
-          "stake": 23.2,
+          "stake": 24.8,
           "profit": null,
           "bank": null
         }
@@ -774,20 +774,20 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 27,
+    "settled": 28,
     "won": 6,
     "placed": 7,
-    "lost": 14,
+    "lost": 15,
     "nr": 3,
-    "pending": 2
+    "pending": 1
   },
-  "staked": 359.3,
-  "returned": 307.98,
-  "profit": -51.32,
+  "staked": 360.9,
+  "returned": 286.38,
+  "profit": -74.52,
   "bank": {
     "start": 797.81,
-    "end": 746.49,
-    "next_stake": 23.2,
+    "end": 723.29,
+    "next_stake": 24.8,
     "ladder": [
       16,
       18,
@@ -814,10 +814,11 @@
       170,
       184,
       200,
-      216
+      216,
+      232
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 746.49
+    "season_end": 723.29
   }
 }
