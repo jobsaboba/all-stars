@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T16:31:08+0000",
+  "updated": "2026-12-05T17:31:02+0000",
   "races": [
     {
       "time": "11:31",
@@ -666,11 +666,11 @@
           "odds": "8/1",
           "jockey": "Jason Hart",
           "trainer": "M Dods",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 20.0,
-          "profit": null,
-          "bank": null
+          "profit": -20.0,
+          "bank": 768.09
         }
       ]
     },
@@ -716,7 +716,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 20.0,
+          "stake": 21.6,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "Joey Ramsden",
           "pos": 0,
           "res": null,
-          "stake": 20.0,
+          "stake": 21.6,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "S England",
           "pos": 0,
           "res": null,
-          "stake": 20.0,
+          "stake": 21.6,
           "profit": null,
           "bank": null
         }
@@ -774,20 +774,20 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 25,
+    "settled": 26,
     "won": 6,
     "placed": 7,
-    "lost": 12,
+    "lost": 13,
     "nr": 3,
-    "pending": 4
+    "pending": 3
   },
-  "staked": 351.3,
-  "returned": 341.58,
-  "profit": -9.72,
+  "staked": 356.1,
+  "returned": 326.38,
+  "profit": -29.72,
   "bank": {
     "start": 797.81,
-    "end": 788.09,
-    "next_stake": 20.0,
+    "end": 768.09,
+    "next_stake": 21.6,
     "ladder": [
       16,
       18,
@@ -812,10 +812,11 @@
       142,
       156,
       170,
-      184
+      184,
+      200
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 788.09
+    "season_end": 768.09
   }
 }
