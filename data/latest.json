@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T15:30:55+0000",
+  "updated": "2026-12-06T16:01:00+0000",
   "races": [
     {
       "time": "12:05",
@@ -330,11 +330,11 @@
           "odds": "13/8",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.14,
+          "bank": 876.62
         }
       ]
     },
@@ -354,11 +354,11 @@
           "odds": "12/1",
           "jockey": "Mr S P Queally",
           "trainer": "J Queally",
-          "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "pos": 11,
+          "res": "LOSE",
+          "stake": 0.5,
+          "profit": -0.5,
+          "bank": 876.12
         }
       ]
     }
@@ -366,28 +366,30 @@
   "score": {
     "picks": 15,
     "races": 15,
-    "settled": 13,
+    "settled": 15,
     "won": 2,
-    "placed": 9,
-    "lost": 2,
+    "placed": 10,
+    "lost": 3,
     "nr": 0,
-    "pending": 2
+    "pending": 0
   },
-  "staked": 370.4,
-  "returned": 494.11,
-  "profit": 123.71,
+  "staked": 370.5,
+  "returned": 493.57,
+  "profit": 123.07,
   "bank": {
     "start": 753.05,
-    "end": 876.76,
-    "next_stake": 0.4,
+    "end": 876.12,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 876.76
+    "season_end": 876.12
   }
 }
