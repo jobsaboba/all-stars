@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T19:31:04+0000",
+  "updated": "2026-12-07T20:01:06+0000",
   "races": [
     {
       "time": "12:07",
@@ -474,11 +474,11 @@
           "odds": "13/2",
           "jockey": "Joe Leavy",
           "trainer": "I Furtado",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 1.17,
+          "bank": 878.96
         }
       ]
     },
@@ -534,19 +534,19 @@
   "score": {
     "picks": 22,
     "races": 22,
-    "settled": 19,
-    "won": 4,
+    "settled": 20,
+    "won": 5,
     "placed": 7,
     "lost": 8,
     "nr": 0,
-    "pending": 3
+    "pending": 2
   },
   "staked": 32.9,
-  "returned": 34.57,
-  "profit": 1.67,
+  "returned": 35.74,
+  "profit": 2.84,
   "bank": {
     "start": 876.12,
-    "end": 877.79,
+    "end": 878.96,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -555,6 +555,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 877.79
+    "season_end": 878.96
   }
 }
