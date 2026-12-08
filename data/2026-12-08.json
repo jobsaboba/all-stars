@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T13:31:19+0000",
+  "updated": "2026-12-08T14:01:13+0000",
   "races": [
     {
       "time": "12:30",
@@ -90,11 +90,11 @@
           "odds": "11/4",
           "jockey": "Paul O'Brien",
           "trainer": "Harry Derham",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.49,
+          "bank": 880.17
         }
       ]
     },
@@ -114,11 +114,11 @@
           "odds": "11/4",
           "jockey": "Ben Pollard",
           "trainer": "R Hannon",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.49,
+          "bank": 880.66
         }
       ]
     },
@@ -582,19 +582,19 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 3,
-    "won": 2,
+    "settled": 5,
+    "won": 4,
     "placed": 1,
     "lost": 0,
     "nr": 3,
-    "pending": 18
+    "pending": 16
   },
   "staked": 6.5,
-  "returned": 7.03,
-  "profit": 0.53,
+  "returned": 8.01,
+  "profit": 1.51,
   "bank": {
     "start": 879.15,
-    "end": 879.68,
+    "end": 880.66,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -603,6 +603,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 879.68
+    "season_end": 880.66
   }
 }
