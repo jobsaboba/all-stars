@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T13:01:08+0000",
+  "updated": "2026-12-08T13:31:19+0000",
   "races": [
     {
       "time": "12:30",
@@ -42,11 +42,11 @@
           "odds": "13/8",
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.1,
+          "bank": 879.38
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "5/4",
           "jockey": "Miss Amy Collier",
           "trainer": "Jack Jones",
-          "pos": 0,
-          "res": null,
-          "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.4,
+          "profit": 0.3,
+          "bank": 879.68
         }
       ]
     },
@@ -582,19 +582,19 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 1,
-    "won": 1,
-    "placed": 0,
+    "settled": 3,
+    "won": 2,
+    "placed": 1,
     "lost": 0,
     "nr": 3,
-    "pending": 20
+    "pending": 18
   },
-  "staked": 6.4,
-  "returned": 6.73,
-  "profit": 0.33,
+  "staked": 6.5,
+  "returned": 7.03,
+  "profit": 0.53,
   "bank": {
     "start": 879.15,
-    "end": 879.48,
+    "end": 879.68,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -603,6 +603,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 879.48
+    "season_end": 879.68
   }
 }
