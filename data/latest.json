@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T14:31:07+0000",
+  "updated": "2026-12-08T15:01:14+0000",
   "races": [
     {
       "time": "12:30",
@@ -186,11 +186,11 @@
           "odds": "4/1",
           "jockey": "Darragh O'Sullivan",
           "trainer": "A W Carroll",
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": 879.96
         }
       ]
     },
@@ -211,10 +211,10 @@
           "jockey": "Philip Donovan",
           "trainer": "D Collins",
           "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 0.5,
+          "profit": -0.5,
+          "bank": 879.46
         }
       ]
     },
@@ -236,7 +236,7 @@
           "trainer": "D M Simcock",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -260,7 +260,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -284,7 +284,7 @@
           "trainer": "N J Gifford",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -308,7 +308,7 @@
           "trainer": "A M Balding",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "C Banham",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "P S McEntee",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "G Boughey",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "R Spencer",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "Charlie Pike",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "Dylan Cunha",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "R Burdon",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Miss Gay Kelleway",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -582,28 +582,30 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 6,
+    "settled": 8,
     "won": 4,
     "placed": 1,
-    "lost": 1,
+    "lost": 3,
     "nr": 3,
-    "pending": 15
+    "pending": 13
   },
-  "staked": 8.0,
-  "returned": 9.21,
-  "profit": 1.21,
+  "staked": 10.7,
+  "returned": 11.01,
+  "profit": 0.31,
   "bank": {
     "start": 879.15,
-    "end": 880.36,
-    "next_stake": 0.4,
+    "end": 879.46,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 880.36
+    "season_end": 879.46
   }
 }
