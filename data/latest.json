@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T17:31:18+0000",
+  "updated": "2026-12-08T18:01:13+0000",
   "races": [
     {
       "time": "12:30",
@@ -426,11 +426,11 @@
           "odds": "6/4",
           "jockey": "George Wood",
           "trainer": "R Spencer",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.27,
+          "bank": 881.22
         }
       ]
     },
@@ -450,11 +450,11 @@
           "odds": "7/1",
           "jockey": "Kieren Fox",
           "trainer": "Charlie Pike",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.06,
+          "bank": 881.28
         }
       ]
     },
@@ -582,19 +582,19 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 15,
-    "won": 6,
-    "placed": 2,
+    "settled": 17,
+    "won": 7,
+    "placed": 3,
     "lost": 7,
     "nr": 3,
-    "pending": 6
+    "pending": 4
   },
   "staked": 11.0,
-  "returned": 12.8,
-  "profit": 1.8,
+  "returned": 13.13,
+  "profit": 2.13,
   "bank": {
     "start": 879.15,
-    "end": 880.95,
+    "end": 881.28,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -603,6 +603,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 880.95
+    "season_end": 881.28
   }
 }
