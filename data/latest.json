@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T15:31:06+0000",
+  "updated": "2026-12-08T16:01:15+0000",
   "races": [
     {
       "time": "12:30",
@@ -282,11 +282,11 @@
           "odds": "14/1",
           "jockey": "Tom Cannon",
           "trainer": "N J Gifford",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": 877.36
         }
       ]
     },
@@ -308,7 +308,7 @@
           "trainer": "A M Balding",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "C Banham",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "P S McEntee",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "G Boughey",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "R Spencer",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "Charlie Pike",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "Dylan Cunha",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "R Burdon",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Miss Gay Kelleway",
           "pos": 0,
           "res": null,
-          "stake": 0.8,
+          "stake": 0.9,
           "profit": null,
           "bank": null
         }
@@ -582,20 +582,20 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 10,
+    "settled": 11,
     "won": 4,
     "placed": 1,
-    "lost": 5,
+    "lost": 6,
     "nr": 3,
-    "pending": 11
+    "pending": 10
   },
-  "staked": 13.0,
-  "returned": 12.01,
-  "profit": -0.99,
+  "staked": 14.0,
+  "returned": 12.21,
+  "profit": -1.79,
   "bank": {
     "start": 879.15,
-    "end": 878.16,
-    "next_stake": 0.8,
+    "end": 877.36,
+    "next_stake": 0.9,
     "ladder": [
       1,
       2,
@@ -604,10 +604,11 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 878.16
+    "season_end": 877.36
   }
 }
