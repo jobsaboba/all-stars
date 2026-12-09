@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T18:31:46+0000",
+  "updated": "2026-12-09T19:01:31+0000",
   "races": [
     {
       "time": "11:54",
@@ -594,11 +594,11 @@
           "odds": "11/10",
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 5.6,
-          "profit": null,
-          "bank": null
+          "profit": 3.7,
+          "bank": 871.67
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "6/1",
           "jockey": "Camillus Byrne",
           "trainer": "J P Fahey",
-          "pos": 0,
-          "res": null,
-          "stake": 5.6,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 4.9,
+          "profit": 0.49,
+          "bank": 872.16
         }
       ]
     },
@@ -644,7 +644,7 @@
           "trainer": "C Appleby",
           "pos": 0,
           "res": null,
-          "stake": 5.6,
+          "stake": 4.4,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "S Crisford",
           "pos": 0,
           "res": null,
-          "stake": 5.6,
+          "stake": 4.4,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "C G Cox",
           "pos": 0,
           "res": null,
-          "stake": 5.6,
+          "stake": 4.4,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "Hayley Burton",
           "pos": 0,
           "res": null,
-          "stake": 5.6,
+          "stake": 4.4,
           "profit": null,
           "bank": null
         }
@@ -726,35 +726,31 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 22,
-    "won": 3,
-    "placed": 11,
+    "settled": 24,
+    "won": 4,
+    "placed": 12,
     "lost": 8,
     "nr": 2,
-    "pending": 6
+    "pending": 4
   },
-  "staked": 89.7,
-  "returned": 77.44,
-  "profit": -12.26,
+  "staked": 84.2,
+  "returned": 76.13,
+  "profit": -8.07,
   "bank": {
     "start": 880.23,
-    "end": 867.97,
-    "next_stake": 5.6,
+    "end": 872.16,
+    "next_stake": 4.4,
     "ladder": [
-      9,
-      11,
       13,
       16,
       19,
       22,
       25,
       28,
-      31,
-      38,
-      47
+      31
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 867.97
+    "season_end": 872.16
   }
 }
