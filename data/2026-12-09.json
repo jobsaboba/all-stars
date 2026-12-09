@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T19:01:31+0000",
+  "updated": "2026-12-09T19:32:12+0000",
   "races": [
     {
       "time": "11:54",
@@ -642,11 +642,11 @@
           "odds": "2/1",
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 4.4,
-          "profit": null,
-          "bank": null
+          "profit": -1.32,
+          "bank": 870.84
         }
       ]
     },
@@ -668,7 +668,7 @@
           "trainer": "S Crisford",
           "pos": 0,
           "res": null,
-          "stake": 4.4,
+          "stake": 5.7,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "C G Cox",
           "pos": 0,
           "res": null,
-          "stake": 4.4,
+          "stake": 5.7,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "Hayley Burton",
           "pos": 0,
           "res": null,
-          "stake": 4.4,
+          "stake": 5.7,
           "profit": null,
           "bank": null
         }
@@ -726,20 +726,20 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 24,
+    "settled": 25,
     "won": 4,
-    "placed": 12,
+    "placed": 13,
     "lost": 8,
     "nr": 2,
-    "pending": 4
+    "pending": 3
   },
-  "staked": 84.2,
-  "returned": 76.13,
-  "profit": -8.07,
+  "staked": 88.1,
+  "returned": 78.71,
+  "profit": -9.39,
   "bank": {
     "start": 880.23,
-    "end": 872.16,
-    "next_stake": 4.4,
+    "end": 870.84,
+    "next_stake": 5.7,
     "ladder": [
       13,
       16,
@@ -747,10 +747,11 @@
       22,
       25,
       28,
-      31
+      31,
+      44
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 872.16
+    "season_end": 870.84
   }
 }
