@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T15:01:51+0000",
+  "updated": "2026-12-10T15:31:21+0000",
   "races": [
     {
       "time": "11:55",
@@ -283,10 +283,10 @@
           "jockey": "Ben Jones",
           "trainer": "B Pauling",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": 885.0
         }
       ]
     },
@@ -306,11 +306,11 @@
           "odds": "9/2",
           "jockey": "J J Slevin",
           "trainer": "S R B Crawford",
-          "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.7,
+          "profit": 1.89,
+          "bank": 886.89
         }
       ]
     },
@@ -332,7 +332,7 @@
           "trainer": "H Fry",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -356,7 +356,7 @@
           "trainer": "R Menzies",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "Charlie Clover",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "Ian Williams",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "M Botti",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -486,30 +486,27 @@
   "score": {
     "picks": 20,
     "races": 20,
-    "settled": 11,
-    "won": 5,
+    "settled": 13,
+    "won": 6,
     "placed": 1,
-    "lost": 5,
+    "lost": 6,
     "nr": 0,
-    "pending": 9
+    "pending": 7
   },
-  "staked": 43.6,
-  "returned": 79.36,
-  "profit": 35.76,
+  "staked": 41.6,
+  "returned": 78.65,
+  "profit": 37.05,
   "bank": {
     "start": 849.84,
-    "end": 885.6,
-    "next_stake": 0.6,
+    "end": 886.89,
+    "next_stake": 0.3,
     "ladder": [
       1,
       2,
-      2,
-      3,
-      4,
-      5
+      2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 885.6
+    "season_end": 886.89
   }
 }
