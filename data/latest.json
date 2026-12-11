@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T17:30:55+0000",
+  "updated": "2026-12-11T18:30:49+0000",
   "races": [
     {
       "time": "11:20",
@@ -403,8 +403,8 @@
           "jockey": "Reese Holohan",
           "trainer": "T G McCourt",
           "pos": 0,
-          "res": null,
-          "stake": 2.5,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -610,11 +610,11 @@
     "won": 3,
     "placed": 4,
     "lost": 8,
-    "nr": 2,
-    "pending": 8
+    "nr": 3,
+    "pending": 7
   },
-  "staked": 40.9,
-  "returned": 32.28,
+  "staked": 38.4,
+  "returned": 29.78,
   "profit": -8.62,
   "bank": {
     "start": 886.53,
