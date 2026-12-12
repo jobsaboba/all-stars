@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T13:01:05+0000",
+  "updated": "2026-12-12T13:31:08+0000",
   "races": [
     {
       "time": "11:30",
@@ -162,11 +162,11 @@
           "odds": "5/1",
           "jockey": "Shane O'Callaghan",
           "trainer": "R O'Sullivan",
-          "pos": 0,
-          "res": null,
+          "pos": 15,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": 906.0
         }
       ]
     },
@@ -186,11 +186,11 @@
           "odds": "8/1",
           "jockey": "Tom Broughton",
           "trainer": "M Comley",
-          "pos": 0,
-          "res": null,
-          "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 1.1,
+          "profit": -1.1,
+          "bank": 904.9
         }
       ]
     },
@@ -212,7 +212,7 @@
           "trainer": "J Tizzard",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -236,7 +236,7 @@
           "trainer": "H De Bromhead",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -260,7 +260,7 @@
           "trainer": "B Pauling",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -284,7 +284,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "J Fahey",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -356,7 +356,7 @@
           "trainer": "N P Littmoden",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "Miss E C Lavelle",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "J C McConnell",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "N J Gifford",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "J S Goldie",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "Adam Kirby",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "F O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "R A Fahey",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "James Owen",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "B Ellison",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "R Hannon",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "A W Carroll",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "G Tutty",
           "pos": 0,
           "res": null,
-          "stake": 1.0,
+          "stake": 1.2,
           "profit": null,
           "bank": null
         }
@@ -822,20 +822,20 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 5,
+    "settled": 7,
     "won": 0,
     "placed": 3,
-    "lost": 2,
+    "lost": 4,
     "nr": 4,
-    "pending": 25
+    "pending": 23
   },
-  "staked": 28.5,
-  "returned": 26.37,
-  "profit": -2.13,
+  "staked": 33.2,
+  "returned": 28.97,
+  "profit": -4.23,
   "bank": {
     "start": 909.13,
-    "end": 907.0,
-    "next_stake": 1.0,
+    "end": 904.9,
+    "next_stake": 1.2,
     "ladder": [
       1,
       2,
@@ -846,10 +846,12 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 907.0
+    "season_end": 904.9
   }
 }
