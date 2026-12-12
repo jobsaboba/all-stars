@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T17:01:12+0000",
+  "updated": "2026-12-12T17:31:13+0000",
   "races": [
     {
       "time": "11:30",
@@ -690,11 +690,11 @@
           "odds": "9/2",
           "jockey": "Hope Regan",
           "trainer": "P Morris",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 3.9,
-          "profit": null,
-          "bank": null
+          "profit": -3.9,
+          "bank": 891.42
         }
       ]
     },
@@ -716,7 +716,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 3.9,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 3.9,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "A W Carroll",
           "pos": 0,
           "res": null,
-          "stake": 3.9,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 3.9,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "G Tutty",
           "pos": 0,
           "res": null,
-          "stake": 3.9,
+          "stake": 4.2,
           "profit": null,
           "bank": null
         }
@@ -822,20 +822,20 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 24,
+    "settled": 25,
     "won": 3,
     "placed": 6,
-    "lost": 15,
+    "lost": 16,
     "nr": 4,
-    "pending": 6
+    "pending": 5
   },
-  "staked": 68.2,
-  "returned": 54.39,
-  "profit": -13.81,
+  "staked": 69.7,
+  "returned": 51.99,
+  "profit": -17.71,
   "bank": {
     "start": 909.13,
-    "end": 895.32,
-    "next_stake": 3.9,
+    "end": 891.42,
+    "next_stake": 4.2,
     "ladder": [
       3,
       4,
@@ -856,10 +856,11 @@
       27,
       30,
       33,
-      36
+      36,
+      39
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 895.32
+    "season_end": 891.42
   }
 }
