@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T16:31:20+0000",
+  "updated": "2026-12-12T17:01:12+0000",
   "races": [
     {
       "time": "11:30",
@@ -666,11 +666,11 @@
           "odds": "6/1",
           "jockey": "Joe Leavy",
           "trainer": "R Hannon",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 3.6,
-          "profit": null,
-          "bank": null
+          "profit": -3.6,
+          "bank": 895.32
         }
       ]
     },
@@ -692,7 +692,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "A W Carroll",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "G Tutty",
           "pos": 0,
           "res": null,
-          "stake": 3.6,
+          "stake": 3.9,
           "profit": null,
           "bank": null
         }
@@ -822,20 +822,20 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 23,
+    "settled": 24,
     "won": 3,
     "placed": 6,
-    "lost": 14,
+    "lost": 15,
     "nr": 4,
-    "pending": 7
+    "pending": 6
   },
-  "staked": 66.4,
-  "returned": 56.19,
-  "profit": -10.21,
+  "staked": 68.2,
+  "returned": 54.39,
+  "profit": -13.81,
   "bank": {
     "start": 909.13,
-    "end": 898.92,
-    "next_stake": 3.6,
+    "end": 895.32,
+    "next_stake": 3.9,
     "ladder": [
       3,
       4,
@@ -855,10 +855,11 @@
       25,
       27,
       30,
-      33
+      33,
+      36
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 898.92
+    "season_end": 895.32
   }
 }
