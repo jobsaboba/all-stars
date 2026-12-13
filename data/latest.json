@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T14:30:40+0000",
+  "updated": "2026-12-13T15:00:41+0000",
   "races": [
     {
       "time": "12:02",
@@ -307,10 +307,10 @@
           "jockey": "Ryan Mania",
           "trainer": "C N Kellett",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 7.6,
-          "profit": null,
-          "bank": null
+          "profit": -7.6,
+          "bank": 881.02
         }
       ]
     },
@@ -331,10 +331,10 @@
           "jockey": "Eoin Staples",
           "trainer": "P Nolan",
           "pos": 0,
-          "res": null,
-          "stake": 7.6,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 8.4,
+          "profit": -8.4,
+          "bank": 872.62
         }
       ]
     },
@@ -356,7 +356,7 @@
           "trainer": "P F Nicholls",
           "pos": 0,
           "res": null,
-          "stake": 7.6,
+          "stake": 9.2,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 7.6,
+          "stake": 9.2,
           "profit": null,
           "bank": null
         }
@@ -390,20 +390,20 @@
   "score": {
     "picks": 16,
     "races": 16,
-    "settled": 11,
+    "settled": 13,
     "won": 3,
     "placed": 2,
-    "lost": 6,
+    "lost": 8,
     "nr": 1,
-    "pending": 4
+    "pending": 2
   },
-  "staked": 101.2,
-  "returned": 113.62,
-  "profit": 12.42,
+  "staked": 105.2,
+  "returned": 101.62,
+  "profit": -3.58,
   "bank": {
     "start": 876.2,
-    "end": 888.62,
-    "next_stake": 7.6,
+    "end": 872.62,
+    "next_stake": 9.2,
     "ladder": [
       8,
       9,
@@ -426,10 +426,12 @@
       50,
       55,
       61,
-      68
+      68,
+      76,
+      84
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 888.62
+    "season_end": 872.62
   }
 }
