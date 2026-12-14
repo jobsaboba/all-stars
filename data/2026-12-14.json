@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T15:30:59+0000",
+  "updated": "2026-12-14T16:01:10+0000",
   "races": [
     {
       "time": "11:50",
@@ -402,11 +402,11 @@
           "odds": "5/1",
           "jockey": "Bryan Carver",
           "trainer": "H Fry",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 19.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": 850.47
         }
       ]
     },
@@ -428,7 +428,7 @@
           "trainer": "James Horton",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "Tom Dascombe",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "D O'Meara",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "I Furtado",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "James Owen",
           "pos": 0,
           "res": null,
-          "stake": 19.8,
+          "stake": 21.3,
           "profit": null,
           "bank": null
         }
@@ -558,20 +558,20 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 15,
+    "settled": 16,
     "won": 4,
-    "placed": 5,
+    "placed": 6,
     "lost": 6,
     "nr": 1,
-    "pending": 7
+    "pending": 6
   },
-  "staked": 328.5,
-  "returned": 308.05,
+  "staked": 337.5,
+  "returned": 317.05,
   "profit": -20.45,
   "bank": {
     "start": 870.92,
     "end": 850.47,
-    "next_stake": 19.8,
+    "next_stake": 21.3,
     "ladder": [
       15,
       17,
@@ -598,7 +598,8 @@
       138,
       153,
       168,
-      183
+      183,
+      198
     ],
     "unit": 0.1,
     "season_start": 10.0,
