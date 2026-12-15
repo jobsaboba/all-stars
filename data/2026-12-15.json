@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T18:30:24+0000",
+  "updated": "2026-12-15T19:00:22+0000",
   "races": [
     {
       "time": "17:00",
@@ -90,11 +90,11 @@
           "odds": "5/2",
           "jockey": "Jason Watson",
           "trainer": "M Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 30.8,
-          "profit": null,
-          "bank": null
+          "profit": -30.8,
+          "bank": 723.23
         }
       ]
     },
@@ -116,7 +116,7 @@
           "trainer": "E Smyth-Osbourne",
           "pos": 0,
           "res": null,
-          "stake": 30.8,
+          "stake": 32.7,
           "profit": null,
           "bank": null
         }
@@ -140,7 +140,7 @@
           "trainer": "H Main",
           "pos": 0,
           "res": null,
-          "stake": 30.8,
+          "stake": 32.7,
           "profit": null,
           "bank": null
         }
@@ -164,7 +164,7 @@
           "trainer": "D M Loughnane",
           "pos": 0,
           "res": null,
-          "stake": 30.8,
+          "stake": 32.7,
           "profit": null,
           "bank": null
         }
@@ -188,7 +188,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 30.8,
+          "stake": 32.7,
           "profit": null,
           "bank": null
         }
@@ -198,20 +198,20 @@
   "score": {
     "picks": 8,
     "races": 8,
-    "settled": 3,
+    "settled": 4,
     "won": 1,
     "placed": 0,
-    "lost": 2,
+    "lost": 3,
     "nr": 0,
-    "pending": 5
+    "pending": 4
   },
-  "staked": 238.4,
-  "returned": 203.88,
-  "profit": -34.52,
+  "staked": 246.0,
+  "returned": 180.68,
+  "profit": -65.32,
   "bank": {
     "start": 788.55,
-    "end": 754.03,
-    "next_stake": 30.8,
+    "end": 723.23,
+    "next_stake": 32.7,
     "ladder": [
       19,
       21,
@@ -242,10 +242,11 @@
       234,
       251,
       270,
-      289
+      289,
+      308
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 754.03
+    "season_end": 723.23
   }
 }
