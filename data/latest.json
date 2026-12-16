@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T17:01:10+0000",
+  "updated": "2026-12-16T17:31:23+0000",
   "races": [
     {
       "time": "12:00",
@@ -450,11 +450,11 @@
           "odds": "4/1",
           "jockey": "Leigh Roche",
           "trainer": "M O'Callaghan",
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 53.9,
-          "profit": null,
-          "bank": null
+          "profit": -53.9,
+          "bank": 837.97
         }
       ]
     },
@@ -474,11 +474,11 @@
           "odds": "12/1",
           "jockey": "Jason Hart",
           "trainer": "I Furtado",
-          "pos": 0,
-          "res": null,
-          "stake": 53.9,
-          "profit": null,
-          "bank": null
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 57.5,
+          "profit": -57.5,
+          "bank": 780.47
         }
       ]
     },
@@ -500,7 +500,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "T G McCourt",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "W McCreery",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "George Baker",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "N Lupini",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "R Hughes",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "D P Coakley",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "D Marnane",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "S C Williams",
           "pos": 0,
           "res": null,
-          "stake": 53.9,
+          "stake": 61.1,
           "profit": null,
           "bank": null
         }
@@ -750,20 +750,20 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 18,
+    "settled": 20,
     "won": 6,
     "placed": 5,
-    "lost": 7,
+    "lost": 9,
     "nr": 0,
-    "pending": 13
+    "pending": 11
   },
-  "staked": 1548.4,
-  "returned": 1707.17,
-  "profit": 158.77,
+  "staked": 1631.2,
+  "returned": 1678.57,
+  "profit": 47.37,
   "bank": {
     "start": 733.1,
-    "end": 891.87,
-    "next_stake": 53.9,
+    "end": 780.47,
+    "next_stake": 61.1,
     "ladder": [
       36,
       39,
@@ -796,10 +796,12 @@
       417,
       442,
       467,
-      503
+      503,
+      539,
+      575
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 891.87
+    "season_end": 780.47
   }
 }
