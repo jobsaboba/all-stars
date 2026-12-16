@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T15:01:01+0000",
+  "updated": "2026-12-16T15:31:11+0000",
   "races": [
     {
       "time": "12:00",
@@ -234,11 +234,11 @@
           "odds": "14/1",
           "jockey": "Owen Lewis",
           "trainer": "R A Teal",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 49.2,
-          "profit": null,
-          "bank": null
+          "profit": -49.2,
+          "bank": 705.64
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "6/1",
           "jockey": "Aamilah Aswat",
           "trainer": "K Bailey & M Nicholls",
-          "pos": 0,
-          "res": null,
-          "stake": 49.2,
-          "profit": null,
-          "bank": null
+          "pos": 8,
+          "res": "LOSE",
+          "stake": 51.7,
+          "profit": -51.7,
+          "bank": 653.94
         }
       ]
     },
@@ -284,7 +284,7 @@
           "trainer": "F O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -308,7 +308,7 @@
           "trainer": "S England",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "Ollie Sangster",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -356,7 +356,7 @@
           "trainer": "W Stone",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "E Lynam",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "Ollie Sangster",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "A M Balding",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "M O'Callaghan",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "I Furtado",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "T G McCourt",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "W McCreery",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "George Baker",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "N Lupini",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "R Hughes",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "D P Coakley",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "D Marnane",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "S C Williams",
           "pos": 0,
           "res": null,
-          "stake": 49.2,
+          "stake": 54.2,
           "profit": null,
           "bank": null
         }
@@ -750,20 +750,20 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 9,
+    "settled": 11,
     "won": 2,
     "placed": 3,
-    "lost": 4,
+    "lost": 6,
     "nr": 0,
-    "pending": 22
+    "pending": 20
   },
-  "staked": 1467.1,
-  "returned": 1488.84,
-  "profit": 21.74,
+  "staked": 1569.6,
+  "returned": 1490.44,
+  "profit": -79.16,
   "bank": {
     "start": 733.1,
-    "end": 754.84,
-    "next_stake": 49.2,
+    "end": 653.94,
+    "next_stake": 54.2,
     "ladder": [
       25,
       27,
@@ -799,10 +799,12 @@
       394,
       417,
       442,
-      467
+      467,
+      492,
+      517
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 754.84
+    "season_end": 653.94
   }
 }
