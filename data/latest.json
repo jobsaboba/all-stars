@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T15:01:10+0000",
+  "updated": "2026-12-17T15:31:08+0000",
   "races": [
     {
       "time": "11:10",
@@ -522,11 +522,11 @@
           "odds": "5/1",
           "jockey": "Philip Byrnes",
           "trainer": "C Byrnes",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": 1195.48
         }
       ]
     },
@@ -546,11 +546,11 @@
           "odds": "3/1",
           "jockey": "Billy Loughnane",
           "trainer": "R Cook & J Bridger",
-          "pos": 0,
-          "res": null,
-          "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "pos": 9,
+          "res": "LOSE",
+          "stake": 0.4,
+          "profit": -0.4,
+          "bank": 1195.08
         }
       ]
     },
@@ -571,10 +571,10 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 0.5,
+          "profit": -0.5,
+          "bank": 1194.58
         }
       ]
     },
@@ -596,7 +596,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "J & T Gosden",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "K R Burke",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "Jamie & Josh Moore",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "C Wallis",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "Ian Williams",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -750,27 +750,30 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 19,
+    "settled": 22,
     "won": 11,
-    "placed": 3,
-    "lost": 5,
+    "placed": 4,
+    "lost": 7,
     "nr": 3,
-    "pending": 9
+    "pending": 6
   },
-  "staked": 12.1,
-  "returned": 23.77,
-  "profit": 11.67,
+  "staked": 14.2,
+  "returned": 24.97,
+  "profit": 10.77,
   "bank": {
     "start": 1183.81,
-    "end": 1195.48,
-    "next_stake": 0.3,
+    "end": 1194.58,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
-      2
+      2,
+      3,
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1195.48
+    "season_end": 1194.58
   }
 }
