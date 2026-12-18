@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T17:01:01+0000",
+  "updated": "2026-12-18T17:31:08+0000",
   "races": [
     {
       "time": "11:35",
@@ -474,11 +474,11 @@
           "odds": "10/1",
           "jockey": "Luke McAteer",
           "trainer": "A McCann",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 1.3,
-          "profit": null,
-          "bank": null
+          "profit": -1.3,
+          "bank": 1199.28
         }
       ]
     },
@@ -500,7 +500,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "J Candlish",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "J P O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "L Russell & M Scudamore",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "A McGuinness",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "K Scott",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "N C Kelly",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "A Brittain",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "Laura Hourigan",
           "pos": 0,
           "res": null,
-          "stake": 1.3,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -726,20 +726,20 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 18,
+    "settled": 19,
     "won": 5,
     "placed": 6,
-    "lost": 7,
+    "lost": 8,
     "nr": 1,
-    "pending": 11
+    "pending": 10
   },
-  "staked": 38.8,
-  "returned": 46.38,
-  "profit": 7.58,
+  "staked": 40.8,
+  "returned": 47.08,
+  "profit": 6.28,
   "bank": {
     "start": 1193.0,
-    "end": 1200.58,
-    "next_stake": 1.3,
+    "end": 1199.28,
+    "next_stake": 1.5,
     "ladder": [
       2,
       2,
@@ -748,10 +748,11 @@
       5,
       7,
       9,
-      11
+      11,
+      13
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1200.58
+    "season_end": 1199.28
   }
 }
