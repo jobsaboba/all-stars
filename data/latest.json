@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T17:31:28+0000",
+  "updated": "2026-12-19T18:01:08+0000",
   "races": [
     {
       "time": "11:32",
@@ -762,11 +762,11 @@
           "odds": "13/2",
           "jockey": "Billy Loughnane",
           "trainer": "A W Carroll",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 17.2,
-          "profit": null,
-          "bank": null
+          "profit": -17.2,
+          "bank": 1166.26
         }
       ]
     },
@@ -786,11 +786,11 @@
           "odds": "7/2",
           "jockey": "Rowan Scott",
           "trainer": "E A L Dunlop",
-          "pos": 0,
-          "res": null,
-          "stake": 17.2,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 18.9,
+          "profit": 39.69,
+          "bank": 1205.95
         }
       ]
     },
@@ -812,7 +812,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 17.2,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 17.2,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "K Scott",
           "pos": 0,
           "res": null,
-          "stake": 17.2,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 17.2,
+          "stake": 0.3,
           "profit": null,
           "bank": null
         }
@@ -894,43 +894,27 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 30,
-    "won": 4,
+    "settled": 32,
+    "won": 5,
     "placed": 9,
-    "lost": 17,
+    "lost": 18,
     "nr": 1,
-    "pending": 6
+    "pending": 4
   },
-  "staked": 375.5,
-  "returned": 362.81,
-  "profit": -12.69,
+  "staked": 309.6,
+  "returned": 319.4,
+  "profit": 9.8,
   "bank": {
     "start": 1196.15,
-    "end": 1183.46,
-    "next_stake": 17.2,
+    "end": 1205.95,
+    "next_stake": 0.3,
     "ladder": [
-      17,
-      21,
-      25,
-      29,
-      33,
-      37,
-      41,
-      45,
-      49,
-      56,
-      63,
-      72,
-      81,
-      90,
-      99,
-      112,
-      125,
-      138,
-      155
+      1,
+      2,
+      2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1183.46
+    "season_end": 1205.95
   }
 }
