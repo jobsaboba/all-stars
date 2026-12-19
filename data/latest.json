@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T17:01:04+0000",
+  "updated": "2026-12-19T17:31:28+0000",
   "races": [
     {
       "time": "11:32",
@@ -714,11 +714,11 @@
           "odds": "7/2",
           "jockey": "Shay Farmer",
           "trainer": "Adam Kirby",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 16.6,
-          "profit": null,
-          "bank": null
+          "profit": 34.86,
+          "bank": 1187.72
         }
       ]
     },
@@ -738,11 +738,11 @@
           "odds": "9/4",
           "jockey": "C Lee",
           "trainer": "H Palmer",
-          "pos": 0,
-          "res": null,
-          "stake": 16.6,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 15.5,
+          "profit": -4.26,
+          "bank": 1183.46
         }
       ]
     },
@@ -764,7 +764,7 @@
           "trainer": "A W Carroll",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "E A L Dunlop",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "K Scott",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 16.6,
+          "stake": 17.2,
           "profit": null,
           "bank": null
         }
@@ -894,22 +894,21 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 28,
-    "won": 3,
-    "placed": 8,
+    "settled": 30,
+    "won": 4,
+    "placed": 9,
     "lost": 17,
     "nr": 1,
-    "pending": 8
+    "pending": 6
   },
-  "staked": 373.0,
-  "returned": 329.71,
-  "profit": -43.29,
+  "staked": 375.5,
+  "returned": 362.81,
+  "profit": -12.69,
   "bank": {
     "start": 1196.15,
-    "end": 1152.86,
-    "next_stake": 16.6,
+    "end": 1183.46,
+    "next_stake": 17.2,
     "ladder": [
-      15,
       17,
       21,
       25,
@@ -928,10 +927,10 @@
       112,
       125,
       138,
-      151
+      155
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1152.86
+    "season_end": 1183.46
   }
 }
