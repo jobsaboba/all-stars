@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T14:01:01+0000",
+  "updated": "2026-12-19T14:31:05+0000",
   "races": [
     {
       "time": "11:32",
@@ -330,11 +330,11 @@
           "odds": "5/1",
           "jockey": "Stan Sheppard",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 7.7,
-          "profit": null,
-          "bank": null
+          "profit": 23.1,
+          "bank": 1171.65
         }
       ]
     },
@@ -354,11 +354,11 @@
           "odds": "11/4",
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
-          "pos": 0,
-          "res": null,
-          "stake": 7.7,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 7.2,
+          "profit": -1.62,
+          "bank": 1170.03
         }
       ]
     },
@@ -404,7 +404,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "P Hobbs & J White",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -452,7 +452,7 @@
           "trainer": "H Main",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -476,7 +476,7 @@
           "trainer": "Miss V Williams",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "C Johnston",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "A King",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "Martin Dunne",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "W Greatrex",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "K R Burke",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "W J Haggas",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "T Kent",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "Adam Kirby",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "H Palmer",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "A W Carroll",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "E A L Dunlop",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "Mrs R Carr",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "K Scott",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 7.7,
+          "stake": 8.1,
           "profit": null,
           "bank": null
         }
@@ -894,22 +894,21 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 13,
-    "won": 0,
-    "placed": 3,
+    "settled": 15,
+    "won": 1,
+    "placed": 4,
     "lost": 10,
     "nr": 1,
-    "pending": 23
+    "pending": 21
   },
-  "staked": 241.7,
-  "returned": 194.1,
-  "profit": -47.6,
+  "staked": 249.6,
+  "returned": 223.48,
+  "profit": -26.12,
   "bank": {
     "start": 1196.15,
-    "end": 1148.55,
-    "next_stake": 7.7,
+    "end": 1170.03,
+    "next_stake": 8.1,
     "ladder": [
-      7,
       9,
       11,
       13,
@@ -925,10 +924,10 @@
       49,
       56,
       63,
-      70
+      72
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1148.55
+    "season_end": 1170.03
   }
 }
