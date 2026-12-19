@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T18:31:08+0000",
+  "updated": "2026-12-19T19:01:11+0000",
   "races": [
     {
       "time": "11:32",
@@ -858,11 +858,11 @@
           "odds": "7/1",
           "jockey": "Rhys Elliott",
           "trainer": "K Scott",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 1.26,
+          "bank": 1208.23
         }
       ]
     },
@@ -894,19 +894,19 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 34,
-    "won": 6,
+    "settled": 35,
+    "won": 7,
     "placed": 10,
     "lost": 18,
     "nr": 1,
-    "pending": 2
+    "pending": 1
   },
   "staked": 309.7,
-  "returned": 320.52,
-  "profit": 10.82,
+  "returned": 321.78,
+  "profit": 12.08,
   "bank": {
     "start": 1196.15,
-    "end": 1206.97,
+    "end": 1208.23,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -915,6 +915,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1206.97
+    "season_end": 1208.23
   }
 }
