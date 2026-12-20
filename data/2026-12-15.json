@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-20T13:30:22+0000",
+  "updated": "2026-12-20T14:00:22+0000",
   "races": [
     {
       "time": "17:00",
@@ -211,14 +211,15 @@
   "bank": {
     "start": 788.55,
     "end": 733.1,
-    "next_stake": 0.5,
+    "next_stake": 0.7,
     "ladder": [
       2,
       2,
-      3
+      3,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1208.86
+    "season_end": 1208.36
   }
 }
