@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T17:30:59+0000",
+  "updated": "2026-12-21T19:00:53+0000",
   "races": [
     {
       "time": "12:10",
@@ -378,11 +378,11 @@
           "odds": "7/4",
           "jockey": "Billy Loughnane",
           "trainer": "C G Cox",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 1.1,
-          "profit": null,
-          "bank": null
+          "profit": -0.36,
+          "bank": 1207.35
         }
       ]
     },
@@ -404,7 +404,7 @@
           "trainer": "R A Teal",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -462,20 +462,20 @@
   "score": {
     "picks": 19,
     "races": 19,
-    "settled": 13,
+    "settled": 14,
     "won": 2,
-    "placed": 8,
+    "placed": 9,
     "lost": 3,
     "nr": 3,
-    "pending": 3
+    "pending": 2
   },
-  "staked": 12.6,
-  "returned": 11.92,
-  "profit": -0.68,
+  "staked": 13.0,
+  "returned": 11.96,
+  "profit": -1.04,
   "bank": {
     "start": 1208.39,
-    "end": 1207.71,
-    "next_stake": 1.1,
+    "end": 1207.35,
+    "next_stake": 1.3,
     "ladder": [
       2,
       2,
@@ -484,10 +484,11 @@
       5,
       6,
       7,
-      9
+      9,
+      11
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1207.71
+    "season_end": 1207.35
   }
 }
