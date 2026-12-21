@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T14:00:44+0000",
+  "updated": "2026-12-21T14:30:53+0000",
   "races": [
     {
       "time": "12:10",
@@ -186,11 +186,11 @@
           "odds": "4/1",
           "jockey": "Brendan Powell",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": -0.05,
+          "bank": 1208.69
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "7/4",
           "jockey": "Sean Quinlan",
           "trainer": "J Candlish",
-          "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.6,
+          "profit": -0.19,
+          "bank": 1208.5
         }
       ]
     },
@@ -284,7 +284,7 @@
           "trainer": "D Killahena & G McPherson",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -308,7 +308,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "H Palmer",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -356,7 +356,7 @@
           "trainer": "Jack Jones",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -380,7 +380,7 @@
           "trainer": "C G Cox",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -404,7 +404,7 @@
           "trainer": "R A Teal",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -428,7 +428,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -462,29 +462,31 @@
   "score": {
     "picks": 19,
     "races": 19,
-    "settled": 7,
+    "settled": 9,
     "won": 2,
-    "placed": 3,
+    "placed": 5,
     "lost": 2,
     "nr": 3,
-    "pending": 9
+    "pending": 7
   },
-  "staked": 9.4,
-  "returned": 9.75,
-  "profit": 0.35,
+  "staked": 10.9,
+  "returned": 11.01,
+  "profit": 0.11,
   "bank": {
     "start": 1208.39,
-    "end": 1208.74,
-    "next_stake": 0.5,
+    "end": 1208.5,
+    "next_stake": 0.7,
     "ladder": [
       1,
       2,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1208.74
+    "season_end": 1208.5
   }
 }
