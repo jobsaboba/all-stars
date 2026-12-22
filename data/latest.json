@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T05:20:01+0000",
+  "updated": "2026-12-22T13:00:30+0000",
   "races": [
     {
       "time": "13:30",
@@ -43,8 +43,8 @@
           "jockey": "Danny McMenamin",
           "trainer": "J Parkinson & S Smith",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -346,11 +346,11 @@
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "nr": 0,
-    "pending": 14
+    "nr": 1,
+    "pending": 13
   },
-  "staked": 4.2,
-  "returned": 4.2,
+  "staked": 3.9,
+  "returned": 3.9,
   "profit": 0,
   "bank": {
     "start": 1210.03,
