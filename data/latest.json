@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T15:30:31+0000",
+  "updated": "2026-12-22T17:00:32+0000",
   "races": [
     {
       "time": "13:30",
@@ -162,11 +162,11 @@
           "odds": "9/4",
           "jockey": "Charlie Tucker",
           "trainer": "Kathy Turner",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.11,
+          "bank": 1210.54
         }
       ]
     },
@@ -188,7 +188,7 @@
           "trainer": "R Stephens",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -212,7 +212,7 @@
           "trainer": "C Banham",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -236,7 +236,7 @@
           "trainer": "Eve Johnson Houghton",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -260,7 +260,7 @@
           "trainer": "K A Ryan",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -284,7 +284,7 @@
           "trainer": "J Insole",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -308,7 +308,7 @@
           "trainer": "P D Evans",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "James Owen",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -342,28 +342,29 @@
   "score": {
     "picks": 14,
     "races": 14,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
-    "placed": 2,
+    "placed": 3,
     "lost": 1,
     "nr": 1,
-    "pending": 8
+    "pending": 7
   },
-  "staked": 5.0,
-  "returned": 5.62,
-  "profit": 0.62,
+  "staked": 5.7,
+  "returned": 6.21,
+  "profit": 0.51,
   "bank": {
     "start": 1210.03,
-    "end": 1210.65,
-    "next_stake": 0.4,
+    "end": 1210.54,
+    "next_stake": 0.5,
     "ladder": [
       1,
       2,
       2,
-      3
+      3,
+      4
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1210.65
+    "season_end": 1210.54
   }
 }
