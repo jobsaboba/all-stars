@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T15:31:42+0000",
+  "updated": "2026-12-26T16:01:37+0000",
   "races": [
     {
       "time": "11:15",
@@ -834,11 +834,11 @@
           "odds": "6/4",
           "jockey": "Craig Nichol",
           "trainer": "A Nicol",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 1.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.42,
+          "bank": 1210.35
         }
       ]
     },
@@ -858,11 +858,11 @@
           "odds": "6/4",
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
-          "stake": 1.2,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 1.4,
+          "profit": 1.26,
+          "bank": 1211.61
         }
       ]
     },
@@ -882,11 +882,11 @@
           "odds": "20/1",
           "jockey": "Finn Lambert",
           "trainer": "T Ellis",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 1.2,
-          "profit": null,
-          "bank": null
+          "profit": -1.2,
+          "bank": 1210.41
         }
       ]
     },
@@ -906,11 +906,11 @@
           "odds": "5/2",
           "jockey": "Mr F R Buckley",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
-          "stake": 1.2,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 1.4,
+          "profit": -0.35,
+          "bank": 1210.06
         }
       ]
     },
@@ -932,7 +932,7 @@
           "trainer": "W Stone",
           "pos": 0,
           "res": null,
-          "stake": 1.2,
+          "stake": 1.6,
           "profit": null,
           "bank": null
         }
@@ -942,30 +942,31 @@
   "score": {
     "picks": 39,
     "races": 39,
-    "settled": 34,
-    "won": 9,
-    "placed": 5,
-    "lost": 20,
+    "settled": 38,
+    "won": 10,
+    "placed": 7,
+    "lost": 21,
     "nr": 0,
-    "pending": 5
+    "pending": 1
   },
-  "staked": 64.9,
-  "returned": 67.98,
-  "profit": 3.08,
+  "staked": 65.7,
+  "returned": 68.07,
+  "profit": 2.37,
   "bank": {
     "start": 1207.69,
-    "end": 1210.77,
-    "next_stake": 1.2,
+    "end": 1210.06,
+    "next_stake": 1.6,
     "ladder": [
-      2,
       2,
       4,
       6,
       8,
-      10
+      10,
+      12,
+      14
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1210.77
+    "season_end": 1210.06
   }
 }
