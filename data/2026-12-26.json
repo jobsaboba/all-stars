@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T14:01:21+0000",
+  "updated": "2026-12-26T14:31:47+0000",
   "races": [
     {
       "time": "11:15",
@@ -498,11 +498,11 @@
           "odds": "4/5",
           "jockey": "C Gethings",
           "trainer": "Ben Clarke",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": 0.24,
+          "bank": 1210.5
         }
       ]
     },
@@ -522,11 +522,11 @@
           "odds": "4/1",
           "jockey": "Sam Ewing",
           "trainer": "J P O'Brien",
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": -0.5,
+          "bank": 1210.0
         }
       ]
     },
@@ -547,10 +547,10 @@
           "jockey": "Rex Dingle",
           "trainer": "A J Honeyball",
           "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 0.7,
+          "profit": -0.7,
+          "bank": 1209.3
         }
       ]
     },
@@ -570,11 +570,11 @@
           "odds": "5/1",
           "jockey": "Beau Morgan",
           "trainer": "B Pauling",
-          "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.9,
+          "profit": -0.9,
+          "bank": 1208.4
         }
       ]
     },
@@ -595,10 +595,10 @@
           "jockey": "Bradley Harris",
           "trainer": "N P Mulholland",
           "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 1.1,
+          "profit": -1.1,
+          "bank": 1207.3
         }
       ]
     },
@@ -620,7 +620,7 @@
           "trainer": "N J Henderson",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "W Greatrex",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "Connor King",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "C Collins",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "C Gordon",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "A Nicol",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "M J McDonagh",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "N J Gifford",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "A J Honeyball",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "A Nicol",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "T Ellis",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -908,7 +908,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -932,7 +932,7 @@
           "trainer": "W Stone",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 1.3,
           "profit": null,
           "bank": null
         }
@@ -942,29 +942,31 @@
   "score": {
     "picks": 39,
     "races": 39,
-    "settled": 20,
-    "won": 5,
+    "settled": 25,
+    "won": 6,
     "placed": 4,
-    "lost": 11,
+    "lost": 15,
     "nr": 0,
-    "pending": 19
+    "pending": 14
   },
-  "staked": 58.5,
-  "returned": 61.07,
-  "profit": 2.57,
+  "staked": 70.9,
+  "returned": 70.51,
+  "profit": -0.39,
   "bank": {
     "start": 1207.69,
-    "end": 1210.26,
-    "next_stake": 0.5,
+    "end": 1207.3,
+    "next_stake": 1.3,
     "ladder": [
-      1,
       2,
       2,
       3,
-      4
+      5,
+      7,
+      9,
+      11
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1210.26
+    "season_end": 1207.3
   }
 }
