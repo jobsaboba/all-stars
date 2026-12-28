@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T14:30:58+0000",
+  "updated": "2026-12-28T15:01:01+0000",
   "races": [
     {
       "time": "11:40",
@@ -426,11 +426,11 @@
           "odds": "12/1",
           "jockey": "Alice Stevens",
           "trainer": "J R Barlow",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": 1223.77
         }
       ]
     },
@@ -450,11 +450,11 @@
           "odds": "7/4",
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.7,
+          "profit": -0.23,
+          "bank": 1223.54
         }
       ]
     },
@@ -474,11 +474,11 @@
           "odds": "5/1",
           "jockey": "Stan Sheppard",
           "trainer": "H D Daly",
-          "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "pos": 9,
+          "res": "LOSE",
+          "stake": 0.8,
+          "profit": -0.8,
+          "bank": 1222.74
         }
       ]
     },
@@ -498,11 +498,11 @@
           "odds": "14/1",
           "jockey": "Gearoid Brouder",
           "trainer": "E McNamara",
-          "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.9,
+          "profit": 7.56,
+          "bank": 1230.3
         }
       ]
     },
@@ -522,11 +522,11 @@
           "odds": "7/1",
           "jockey": "Tyler Heard",
           "trainer": "J & T Gosden",
-          "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "pos": 8,
+          "res": "LOSE",
+          "stake": 0.3,
+          "profit": -0.3,
+          "bank": 1230.0
         }
       ]
     },
@@ -548,7 +548,7 @@
           "trainer": "James Owen",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "P A Kirby",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "D McCain Jnr",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "G Elliott",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "R M Beckett",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "S Dixon",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "T D Easterby",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.4,
           "profit": null,
           "bank": null
         }
@@ -774,30 +774,28 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 16,
-    "won": 8,
-    "placed": 2,
-    "lost": 6,
+    "settled": 21,
+    "won": 9,
+    "placed": 3,
+    "lost": 9,
     "nr": 2,
-    "pending": 14
+    "pending": 9
   },
-  "staked": 14.3,
-  "returned": 19.05,
-  "profit": 4.75,
+  "staked": 12.8,
+  "returned": 23.18,
+  "profit": 10.38,
   "bank": {
     "start": 1219.62,
-    "end": 1224.37,
-    "next_stake": 0.6,
+    "end": 1230.0,
+    "next_stake": 0.4,
     "ladder": [
       1,
       2,
       2,
-      3,
-      4,
-      5
+      3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1224.37
+    "season_end": 1230.0
   }
 }
