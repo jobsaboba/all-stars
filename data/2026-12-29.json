@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T16:01:05+0000",
+  "updated": "2026-12-29T18:31:15+0000",
   "races": [
     {
       "time": "11:40",
@@ -570,11 +570,11 @@
           "odds": "9/4",
           "jockey": "Billy Loughnane",
           "trainer": "G Boughey",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 4.4,
-          "profit": null,
-          "bank": null
+          "profit": 5.94,
+          "bank": 1202.73
         }
       ]
     },
@@ -630,22 +630,21 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 22,
-    "won": 0,
+    "settled": 23,
+    "won": 1,
     "placed": 6,
     "lost": 16,
     "nr": 1,
-    "pending": 3
+    "pending": 2
   },
   "staked": 65.0,
-  "returned": 30.47,
-  "profit": -34.53,
+  "returned": 36.41,
+  "profit": -28.59,
   "bank": {
     "start": 1231.32,
-    "end": 1196.79,
+    "end": 1202.73,
     "next_stake": 4.4,
     "ladder": [
-      2,
       4,
       6,
       8,
@@ -664,11 +663,10 @@
       34,
       36,
       38,
-      40,
-      42
+      40
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1196.79
+    "season_end": 1202.73
   }
 }
