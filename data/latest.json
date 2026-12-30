@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-30T15:00:38+0000",
+  "updated": "2026-12-30T15:30:51+0000",
   "races": [
     {
       "time": "12:15",
@@ -186,11 +186,11 @@
           "odds": "5/1",
           "jockey": "Jonjo O'Neill Jr.",
           "trainer": "J & A O'Neill",
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 6.2,
-          "profit": null,
-          "bank": null
+          "profit": -6.2,
+          "bank": 1194.1
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "4/1",
           "jockey": "S Bowen",
           "trainer": "T R Gretton",
-          "pos": 0,
-          "res": null,
-          "stake": 6.2,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 7.4,
+          "profit": -7.4,
+          "bank": 1186.7
         }
       ]
     },
@@ -236,7 +236,7 @@
           "trainer": "K P De Foy",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -260,7 +260,7 @@
           "trainer": "G A Harker",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -284,7 +284,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -308,7 +308,7 @@
           "trainer": "P Morris",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -332,7 +332,7 @@
           "trainer": "R Spencer",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -356,7 +356,7 @@
           "trainer": "M Dods",
           "pos": 0,
           "res": null,
-          "stake": 6.2,
+          "stake": 8.6,
           "profit": null,
           "bank": null
         }
@@ -366,20 +366,20 @@
   "score": {
     "picks": 15,
     "races": 15,
-    "settled": 7,
+    "settled": 9,
     "won": 1,
     "placed": 3,
-    "lost": 3,
+    "lost": 5,
     "nr": 0,
-    "pending": 8
+    "pending": 6
   },
-  "staked": 92.6,
-  "returned": 94.13,
-  "profit": 1.53,
+  "staked": 108.2,
+  "returned": 96.13,
+  "profit": -12.07,
   "bank": {
     "start": 1198.77,
-    "end": 1200.3,
-    "next_stake": 6.2,
+    "end": 1186.7,
+    "next_stake": 8.6,
     "ladder": [
       12,
       14,
@@ -396,10 +396,12 @@
       36,
       38,
       44,
-      50
+      50,
+      62,
+      74
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1200.3
+    "season_end": 1186.7
   }
 }
