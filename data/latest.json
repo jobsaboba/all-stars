@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T15:00:58+0000",
+  "updated": "2026-12-31T15:30:51+0000",
   "races": [
     {
       "time": "11:10",
@@ -475,10 +475,10 @@
           "jockey": "Toby Wynne",
           "trainer": "S Allwood",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": 1236.34
         }
       ]
     },
@@ -499,10 +499,10 @@
           "jockey": "Danny Power",
           "trainer": "H De Bromhead",
           "pos": 0,
-          "res": null,
-          "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "res": "LOSE",
+          "stake": 0.7,
+          "profit": -0.7,
+          "bank": 1235.64
         }
       ]
     },
@@ -524,7 +524,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "P Phelan",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 0.6,
+          "stake": 0.8,
           "profit": null,
           "bank": null
         }
@@ -606,30 +606,32 @@
   "score": {
     "picks": 25,
     "races": 25,
-    "settled": 18,
+    "settled": 20,
     "won": 7,
     "placed": 5,
-    "lost": 6,
+    "lost": 8,
     "nr": 1,
-    "pending": 6
+    "pending": 4
   },
-  "staked": 21.5,
-  "returned": 48.1,
-  "profit": 26.6,
+  "staked": 22.4,
+  "returned": 47.7,
+  "profit": 25.3,
   "bank": {
     "start": 1210.34,
-    "end": 1236.94,
-    "next_stake": 0.6,
+    "end": 1235.64,
+    "next_stake": 0.8,
     "ladder": [
       1,
       2,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1236.94
+    "season_end": 1235.64
   }
 }
