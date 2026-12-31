@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T14:30:52+0000",
+  "updated": "2026-12-31T15:00:58+0000",
   "races": [
     {
       "time": "11:10",
@@ -403,10 +403,10 @@
           "jockey": "Aamilah Aswat",
           "trainer": "K Bailey & M Nicholls",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": 1236.99
         }
       ]
     },
@@ -426,11 +426,11 @@
           "odds": "4/1",
           "jockey": "Aine Connolly",
           "trainer": "S G Carey",
-          "pos": 0,
-          "res": null,
-          "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.5,
+          "profit": -0.05,
+          "bank": 1236.94
         }
       ]
     },
@@ -476,7 +476,7 @@
           "trainer": "S Allwood",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "H De Bromhead",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "D Skelton",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "P Phelan",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -596,7 +596,7 @@
           "trainer": "W P Mullins",
           "pos": 0,
           "res": null,
-          "stake": 0.4,
+          "stake": 0.6,
           "profit": null,
           "bank": null
         }
@@ -606,28 +606,30 @@
   "score": {
     "picks": 25,
     "races": 25,
-    "settled": 16,
+    "settled": 18,
     "won": 7,
-    "placed": 4,
-    "lost": 5,
+    "placed": 5,
+    "lost": 6,
     "nr": 1,
-    "pending": 8
+    "pending": 6
   },
-  "staked": 20.2,
-  "returned": 47.25,
-  "profit": 27.05,
+  "staked": 21.5,
+  "returned": 48.1,
+  "profit": 26.6,
   "bank": {
     "start": 1210.34,
-    "end": 1237.39,
-    "next_stake": 0.4,
+    "end": 1236.94,
+    "next_stake": 0.6,
     "ladder": [
       1,
       2,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1237.39
+    "season_end": 1236.94
   }
 }
