@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T15:31:18+0000",
+  "updated": "2027-01-01T16:01:13+0000",
   "races": [
     {
       "time": "11:45",
@@ -666,11 +666,11 @@
           "odds": "14/1",
           "jockey": "Jack Tudor",
           "trainer": "Christian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 2.52,
+          "bank": 1261.4
         }
       ]
     },
@@ -690,11 +690,11 @@
           "odds": "7/2",
           "jockey": "Alex Jary",
           "trainer": "N Tinkler",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": 1261.1
         }
       ]
     },
@@ -714,11 +714,11 @@
           "odds": "9/2",
           "jockey": "Mr B M Coonan",
           "trainer": "William P Murphy",
-          "pos": 0,
-          "res": null,
-          "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.4,
+          "profit": -0.02,
+          "bank": 1261.08
         }
       ]
     },
@@ -788,7 +788,7 @@
           "trainer": "Grant Tuer",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "Ian Williams",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "A D Brown",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "M Herrington",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.5,
           "profit": null,
           "bank": null
         }
@@ -894,27 +894,29 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 20,
-    "won": 5,
-    "placed": 8,
-    "lost": 7,
+    "settled": 23,
+    "won": 6,
+    "placed": 9,
+    "lost": 8,
     "nr": 9,
-    "pending": 8
+    "pending": 5
   },
-  "staked": 28.4,
-  "returned": 52.55,
-  "profit": 24.15,
+  "staked": 29.5,
+  "returned": 55.85,
+  "profit": 26.35,
   "bank": {
     "start": 1234.73,
-    "end": 1258.88,
-    "next_stake": 0.3,
+    "end": 1261.08,
+    "next_stake": 0.5,
     "ladder": [
       1,
       2,
-      2
+      2,
+      3,
+      4
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1258.88
+    "season_end": 1261.08
   }
 }
