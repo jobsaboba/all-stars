@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T13:31:16+0000",
+  "updated": "2027-01-01T14:31:18+0000",
   "races": [
     {
       "time": "11:45",
@@ -234,11 +234,11 @@
           "odds": "11/8",
           "jockey": "C O'Farrell",
           "trainer": "D Pipe",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 1.1,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": 1235.69
         }
       ]
     },
@@ -354,11 +354,11 @@
           "odds": "6/1",
           "jockey": "Jack Stenhouse",
           "trainer": "Miss L Blackford",
-          "pos": 0,
-          "res": null,
-          "stake": 1.1,
-          "profit": null,
-          "bank": null
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 1.3,
+          "profit": -1.3,
+          "bank": 1234.39
         }
       ]
     },
@@ -380,7 +380,7 @@
           "trainer": "P F Nicholls",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -402,11 +402,11 @@
           "odds": "3/1",
           "jockey": "Shane Gray",
           "trainer": "D Bourke",
-          "pos": 0,
-          "res": null,
-          "stake": 1.1,
-          "profit": null,
-          "bank": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 1.5,
+          "profit": -1.5,
+          "bank": 1232.89
         }
       ]
     },
@@ -426,11 +426,11 @@
           "odds": "15/8",
           "jockey": "Darragh O'Keeffe",
           "trainer": "H De Bromhead",
-          "pos": 0,
-          "res": null,
-          "stake": 1.1,
-          "profit": null,
-          "bank": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 1.7,
+          "profit": 1.91,
+          "bank": 1234.8
         }
       ]
     },
@@ -476,7 +476,7 @@
           "trainer": "C Honour",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -500,7 +500,7 @@
           "trainer": "N W Alexander",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -524,7 +524,7 @@
           "trainer": "Christian Williams",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -548,7 +548,7 @@
           "trainer": "E Walker",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -572,7 +572,7 @@
           "trainer": "T O'Brien",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -620,7 +620,7 @@
           "trainer": "Miss E C Lavelle",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "Ewan Whillans",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "Christian Williams",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "N Tinkler",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "William P Murphy",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "Grant Tuer",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "Ian Williams",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -836,7 +836,7 @@
           "trainer": "A D Brown",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "M Herrington",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 1.1,
+          "stake": 1.5,
           "profit": null,
           "bank": null
         }
@@ -894,31 +894,32 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 8,
-    "won": 1,
-    "placed": 5,
-    "lost": 2,
+    "settled": 12,
+    "won": 2,
+    "placed": 6,
+    "lost": 4,
     "nr": 9,
-    "pending": 20
+    "pending": 16
   },
-  "staked": 27.5,
-  "returned": 28.86,
-  "profit": 1.36,
+  "staked": 35.1,
+  "returned": 35.17,
+  "profit": 0.07,
   "bank": {
     "start": 1234.73,
-    "end": 1236.09,
-    "next_stake": 1.1,
+    "end": 1234.8,
+    "next_stake": 1.5,
     "ladder": [
-      2,
       2,
       3,
       4,
       5,
       7,
-      9
+      9,
+      11,
+      13
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1236.09
+    "season_end": 1234.8
   }
 }
