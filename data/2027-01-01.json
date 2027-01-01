@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T16:01:13+0000",
+  "updated": "2027-01-01T16:31:32+0000",
   "races": [
     {
       "time": "11:45",
@@ -786,11 +786,11 @@
           "odds": "7/2",
           "jockey": "Oliver Stammers",
           "trainer": "Grant Tuer",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "profit": -0.5,
+          "bank": 1260.58
         }
       ]
     },
@@ -810,11 +810,11 @@
           "odds": "7/2",
           "jockey": "Edward Greatrex",
           "trainer": "Ian Williams",
-          "pos": 0,
-          "res": null,
-          "stake": 0.5,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.6,
+          "profit": -0.6,
+          "bank": 1259.98
         }
       ]
     },
@@ -836,7 +836,7 @@
           "trainer": "A D Brown",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -860,7 +860,7 @@
           "trainer": "M Herrington",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -884,7 +884,7 @@
           "trainer": "R Craggs",
           "pos": 0,
           "res": null,
-          "stake": 0.5,
+          "stake": 0.7,
           "profit": null,
           "bank": null
         }
@@ -894,29 +894,31 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 23,
+    "settled": 25,
     "won": 6,
     "placed": 9,
-    "lost": 8,
+    "lost": 10,
     "nr": 9,
-    "pending": 5
+    "pending": 3
   },
-  "staked": 29.5,
-  "returned": 55.85,
-  "profit": 26.35,
+  "staked": 30.2,
+  "returned": 55.45,
+  "profit": 25.25,
   "bank": {
     "start": 1234.73,
-    "end": 1261.08,
-    "next_stake": 0.5,
+    "end": 1259.98,
+    "next_stake": 0.7,
     "ladder": [
       1,
       2,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1261.08
+    "season_end": 1259.98
   }
 }
