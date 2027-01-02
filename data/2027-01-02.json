@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T15:00:59+0000",
+  "updated": "2027-01-02T15:30:50+0000",
   "races": [
     {
       "time": "11:35",
@@ -498,11 +498,11 @@
           "odds": "5/2",
           "jockey": "Callum Hutchinson",
           "trainer": "A M Balding",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.05,
+          "bank": 1263.95
         }
       ]
     },
@@ -522,11 +522,11 @@
           "odds": "7/2",
           "jockey": "Jamie Hamilton",
           "trainer": "M Walford",
-          "pos": 0,
-          "res": null,
-          "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.4,
+          "profit": -0.4,
+          "bank": 1263.55
         }
       ]
     },
@@ -546,11 +546,11 @@
           "odds": "5/2",
           "jockey": "Darragh O'Keeffe",
           "trainer": "A McNamara",
-          "pos": 0,
-          "res": null,
-          "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "pos": 7,
+          "res": "LOSE",
+          "stake": 0.6,
+          "profit": -0.6,
+          "bank": 1262.95
         }
       ]
     },
@@ -570,11 +570,11 @@
           "odds": "7/2",
           "jockey": "Harry Davies",
           "trainer": "S Crisford",
-          "pos": 0,
-          "res": null,
-          "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.8,
+          "profit": -0.12,
+          "bank": 1262.83
         }
       ]
     },
@@ -620,7 +620,7 @@
           "trainer": "M Appleby",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -644,7 +644,7 @@
           "trainer": "D W Whillans",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -668,7 +668,7 @@
           "trainer": "D Queally",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -692,7 +692,7 @@
           "trainer": "A Keatley",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -716,7 +716,7 @@
           "trainer": "J R Fanshawe",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -740,7 +740,7 @@
           "trainer": "J R Fanshawe",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -764,7 +764,7 @@
           "trainer": "Peter Fahey",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -788,7 +788,7 @@
           "trainer": "E Bethell",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -812,7 +812,7 @@
           "trainer": "T D Barron",
           "pos": 0,
           "res": null,
-          "stake": 0.2,
+          "stake": 1.0,
           "profit": null,
           "bank": null
         }
@@ -822,25 +822,29 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 15,
+    "settled": 19,
     "won": 6,
-    "placed": 4,
-    "lost": 5,
+    "placed": 6,
+    "lost": 7,
     "nr": 6,
-    "pending": 13
+    "pending": 9
   },
-  "staked": 14.0,
-  "returned": 19.8,
-  "profit": 5.8,
+  "staked": 22.4,
+  "returned": 27.03,
+  "profit": 4.63,
   "bank": {
     "start": 1258.2,
-    "end": 1264.0,
-    "next_stake": 0.2,
+    "end": 1262.83,
+    "next_stake": 1.0,
     "ladder": [
-      2
+      2,
+      2,
+      4,
+      6,
+      8
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": 1264.0
+    "season_end": 1262.83
   }
 }
